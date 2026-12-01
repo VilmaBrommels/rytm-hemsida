@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NTW456JWHF"></script>
+<!-- Google Analytics laddas först när besökaren har sagt ja i kakrutan (valet sparas i webbläsaren som "rytm-kakor") -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-NTW456JWHF');
+  window.rytmGA = function () {
+    if (window.__rytmGA) return; window.__rytmGA = true;
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NTW456JWHF'; document.head.appendChild(s);
+    gtag('js', new Date()); gtag('config', 'G-NTW456JWHF');
+  };
+  try { if (localStorage.getItem('rytm-kakor') === 'ja') window.rytmGA(); } catch (e) {}
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -101,7 +104,7 @@
 <div><a class="logo" href="index.html">rytm</a><p>Träning och kost i takt med din cykel. Byggd i Sverige.</p><p class="social"><a href="https://www.facebook.com/share/1EuusvxUTf/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Rytm på Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 20.5v-7.2h2.5l.4-2.9h-2.900V8.600c0-.900.300-1.500 1.600-1.500h1.500V4.500c-.300 0-1.200-.100-2.200-.100-2.300 0-3.800 1.400-3.800 3.900v2.100H8.200v2.900h2.500v7.200z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@rytmstudio" target="_blank" rel="noopener noreferrer" aria-label="Rytm på TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 4v9.600a3.400 3.400 0 1 1-2.900-3.360"/><path d="M13.800 4c.400 2.400 1.900 3.900 4.200 4.200"/></svg></a></p></div>
 <div class="foot-col"><span class="label">Produkt</span><a href="appen.html">Appen</a><a href="cykeln.html">Cykeln</a><a href="mal.html">Mål</a><a href="pris.html">Pris</a><a href="https://app.rytmstudio.se">Öppna appen</a></div>
 <div class="foot-col"><span class="label">Rytm</span><a href="om.html">Om oss</a><a href="kunskap.html">Kunskapsbank</a><a href="fragor.html">Vanliga frågor</a><a href="om.html#kontakt">Kontakt</a></div>
-<div class="foot-col"><span class="label">Juridik</span><a href="din-data.html">Din data</a><a href="integritet.html">Integritetspolicy</a><a href="villkor.html">Allmänna villkor</a></div>
+<div class="foot-col"><span class="label">Juridik</span><a href="din-data.html">Din data</a><a href="integritet.html">Integritetspolicy</a><a href="villkor.html">Allmänna villkor</a><button type="button" class="foot-btn" data-kakor>Kakor</button></div>
 </div>
 <div class="foot-base"><span>© 2026 Rytm · rytmstudio.se</span><span>Rytm är ett träningsverktyg och ersätter inte sjukvård eller medicinsk rådgivning.</span></div>
 </div></footer>

@@ -271,4 +271,22 @@
     });
     setTimeout(function () { $$('.pre').forEach(function (el) { el.classList.remove('pre'); }); }, 6000);
   } else { fillWater(); }
+
+  /* Cookie choice: Google Analytics is only loaded after a yes. The choice is kept in this browser and can be changed from the footer. */
+  (function () {
+    var KEY = 'rytm-kakor', get = function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } }, put = function (v) { try { localStorage.setItem(KEY, v); } catch (e) { /* the choice then lasts for this page only */ } };
+    var T = EN ? ['We use cookies from Google Analytics to see how the site is used, and only if you say yes.', 'Accept', 'No thanks', 'Read more', 'Cookies'] : ['Vi använder kakor från Google Analytics för att se hur sajten används, och bara om du säger ja.', 'Godkänn', 'Nej tack', 'Läs mer', 'Kakor'];
+    var bar = null;
+    function close() { if (bar) { bar.remove(); bar = null; } }
+    function show() {
+      if (bar) return; bar = document.createElement('div'); bar.className = 'kakor'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', T[4]);
+      bar.innerHTML = '<p></p><div><button type="button" class="btn small" data-k="ja"></button><button type="button" class="btn small nej" data-k="nej"></button></div>';
+      var p = bar.querySelector('p'), a = document.createElement('a'); p.textContent = T[0] + ' '; a.href = 'din-data.html'; a.textContent = T[3]; p.appendChild(a);
+      bar.querySelector('[data-k=ja]').textContent = T[1]; bar.querySelector('[data-k=nej]').textContent = T[2];
+      bar.addEventListener('click', function (ev) { var k = ev.target.getAttribute && ev.target.getAttribute('data-k'); if (!k) return; put(k); if (k === 'ja' && window.rytmGA) window.rytmGA(); close(); });
+      document.body.appendChild(bar);
+    }
+    if (!get()) show();
+    document.addEventListener('click', function (ev) { var t = ev.target.closest && ev.target.closest('[data-kakor]'); if (t) show(); });
+  })();
 })();

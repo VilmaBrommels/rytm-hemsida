@@ -726,3 +726,13 @@ footer .social a:hover, footer .social a:focus-visible { opacity: 1; background:
 /* phone: the menu row has the wordmark with its heart, the language link, the app button and the menu button */
 @media (max-width: 480px) { .nav { gap: 8px; } .nav-cta { gap: 6px; } .nav-cta .btn.small { padding: 10px 13px; font-size: 13.5px; } .nav .menu-btn { padding-inline: 12px; font-size: 13.5px; } .nav .lang { font-size: 12.5px; } .nav .logo { font-size: 27px; } }
 @media (max-width: 350px) { .nav .lang { display: none; } }
+
+/* cookie choice */
+.kakor { position: fixed; z-index: 1000; left: max(16px, env(safe-area-inset-left, 0px)); right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); max-width: 620px; margin-inline: auto; display: flex; align-items: center; gap: 16px 20px; flex-wrap: wrap; justify-content: space-between;
+  background: #fff; color: #2E1921; border-radius: 22px; padding: 16px 18px; box-shadow: 0 24px 50px -22px rgba(46, 25, 33, .55), 0 0 0 1px rgba(46, 25, 33, .06); }
+.kakor p { margin: 0; flex: 1 1 260px; font-size: 14px; line-height: 1.5; } .kakor p a { color: inherit; }
+.kakor div { display: flex; gap: 8px; flex: none; } .kakor .btn.small { padding: 10px 16px; font-size: 14px; }
+.kakor .btn.nej { background: transparent; color: inherit; border: 1px solid rgba(46, 25, 33, .3); box-shadow: none; }
+.foot-btn { appearance: none; background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; }
+.foot-col .foot-btn:hover, .foot-col .foot-btn:focus-visible { text-decoration: underline; }
+.kakor ~ .float-cta, body:has(.kakor) .float-cta { display: none; }
