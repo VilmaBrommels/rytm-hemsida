@@ -1,0 +1,38 @@
+# Rytm
+
+> Rytm is a Swedish training app that adapts the week's workouts to the four phases of the menstrual cycle and calculates calories, macros and water for the user's goal. The app runs in the browser at https://app.rytmstudio.se and is free to get started with.
+
+## Facts
+
+- Four phases in a 28-day cycle: menstruation (days 1–5, suggested intensity 40 %), follicular phase (days 6–12, 100 %), ovulation (days 13–15, 95 %), luteal phase (days 16–28, 65 %).
+- Ovulation is assumed to fall 14 days before the next period. Logged bleeding takes precedence over the forecast. After two logged cycle starts, the user's own cycle length is used.
+- 269 exercises with a step-by-step guide, 11 ready-made programs, 355 recipes with calculated macros.
+- Weekly menu with shopping list, own recipes, own sessions and programs, suggestions for the next weight, a timer for static exercises, weekly summary.
+- Over 450 restaurant and takeaway dishes with approximate nutritional values.
+- Five goals: Build muscle (+220 kcal, 1.9 g protein/kg), Lose weight (−450 kcal, 2.0 g/kg), Gain weight (+420 kcal, 1.8 g/kg), Mobility & strength (±0 kcal, 1.6 g/kg), Maintain & feel good (±0 kcal, 1.7 g/kg).
+- Water target: 35 ml per kilo of body weight, in glasses of 250 ml, between 6 and 12 glasses.
+- Rytm is a training tool. It is not medical advice and not contraception. Age limit 16 years.
+
+## Pages
+
+- [Home](https://rytmstudio.se/en/): overview
+- [The cycle](https://rytmstudio.se/en/cykeln): how to train with the menstrual cycle and how the app works out the phases
+- [The app](https://rytmstudio.se/en/appen): all features
+- [Goals](https://rytmstudio.se/en/mal): how calories, protein and water are calculated
+- [Pricing](https://rytmstudio.se/en/pris): free today, no card details, no paid subscription
+- [Your data](https://rytmstudio.se/en/din-data): what is stored, providers, deletion within 30 days
+- [Common questions](https://rytmstudio.se/en/fragor)
+- [About us](https://rytmstudio.se/en/om): who is behind it and contact
+- [Privacy policy](https://rytmstudio.se/en/integritet)
+- [Terms and conditions](https://rytmstudio.se/en/villkor)
+
+## Knowledge base
+
+- [Knowledge base](https://rytmstudio.se/en/kunskap): all articles
+- [Training on your period: can you, and how hard?](https://rytmstudio.se/en/trana-under-mens): Can you train on your period? Yes. Here is what the research says about performance, period pain and iron, and how to adjust the session.
+- [Training in the follicular phase: are you strongest then?](https://rytmstudio.se/en/trana-i-follikelfasen): Are you strongest in the follicular phase? A Swedish study suggests so, but the research is not unanimous. How to use the phase in your training.
+- [Training at ovulation: peak form and your knees.](https://rytmstudio.se/en/trana-vid-agglossning): How should you train at ovulation? What the research says about strength and the knee joints, and why you should warm up properly.
+- [Training in the luteal phase: PMS, hunger and steady training.](https://rytmstudio.se/en/trana-i-lutealfasen): How do you train in the luteal phase and before your period? About PMS, why you are hungrier and how to adjust your training.
+- [What does the research say about training with the menstrual cycle?](https://rytmstudio.se/en/forskning-traning-menscykeln): Does training with your menstrual cycle work? A review of the research, claim by claim, with sources.
+
+Contact: rytmstudio@hotmail.com

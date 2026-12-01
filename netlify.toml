@@ -1,0 +1,35 @@
+# Hemsidan är färdigbyggd och ligger i repots rot. Netlify publicerar den som den är, utan byggsteg.
+# Källtexterna (src/, src-en/) och byggskripten ligger i samma repo men ska inte gå att öppna på sajten.
+[build]
+  publish = "."
+  command = "echo 'Inget byggsteg: statisk hemsida'"
+
+[[redirects]]
+  from = "/src/*"
+  to = "/"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/src-en/*"
+  to = "/"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/build.py"
+  to = "/"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/build_en.py"
+  to = "/"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/README.md"
+  to = "/"
+  status = 404
+  force = true

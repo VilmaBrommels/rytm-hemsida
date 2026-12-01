@@ -1,0 +1,155 @@
+<div class="hero-main">
+  <div class="hero-copy">
+    <p class="label">Träning i takt med dig</p>
+    <h1>
+      <span class="ln"><span>Träning och kost</span></span>
+      <span class="ln"><span><em>i takt med</em></span></span>
+      <span class="ln"><span><em>din cykel.</em></span></span>
+    </h1>
+    <p class="lede">Rytm är träningsappen som lägger upp veckan efter din menscykel. Tungt när kroppen är som starkast, lugnare när den behöver vila.</p>
+    <div class="cta-row">
+      <a class="btn" href="{{APP}}">Kom igång gratis <i aria-hidden="true">→</i></a>
+      <a class="link" href="cykeln.html">Så styr cykeln</a>
+    </div>
+  </div>
+
+  <div class="phone-wrap">
+    <div class="ghost" aria-hidden="true"><span>rytm</span></div>
+    {{PHONE_APP}}
+  </div>
+
+  <div class="side" aria-live="polite">
+    <span class="label"><i class="pdot"></i>Fas <span data-out="idx">02</span> / 04</span>
+    <h3 data-out="label">Follikelfas</h3>
+    <p data-out="why">Stigande östrogen ger mer kraft och snabbare återhämtning. Perfekt för progressiv överbelastning och att slå rekord.</p>
+    <div class="side-row">
+      <span class="num"><span data-out="intensity">100</span><small>% intensitet</small></span>
+      <span class="arrows">
+        <button type="button" id="prev" aria-label="Föregående fas">←</button>
+        <button type="button" id="next" aria-label="Nästa fas">→</button>
+      </span>
+    </div>
+  </div>
+</div>
+{{RULER}}
+<!--BODY-->
+<div class="wrap manifesto">
+  <span class="label">Tanken bakom</span>
+  <p id="manifesto">Kroppen är inte likadan varje dag i månaden. Rytm läser av var du är i cykeln och lägger passen där de gör mest nytta.</p>
+</div>
+
+<div class="night-pad" id="faser">
+  <div class="night">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="label">Fyra faser, en plan</p>
+        <h2>Din energi går i vågor. <em>Planen också.</em></h2>
+        <p class="lede">Logga din mens under Cykel så anpassas veckans pass efter dina faser. Välj en fas för att se vad Rytm föreslår.</p>
+      </div>
+      <div class="rv">
+        {{CURVE}}
+        <p class="sec-foot"><a class="more" href="cykeln.html">Allt om faserna och hur Rytm räknar <span aria-hidden="true">→</span></a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="appen">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="label">Appen</p>
+      <h2>Allt du loggar, <em>på ett ställe.</em></h2>
+      <p class="lede">Träning, kost och cykel hänger ihop i Rytm. Du loggar ett set, en måltid eller din mens, och resten av appen räknar om.</p>
+    </div>
+    <div class="story" id="story">
+      <div class="story-phone">{{PHONE_STORY}}</div>
+      <ol class="story-steps">
+        <li class="story-step" data-screen="Cykel">
+          <span class="label">Först</span><h3>Logga din mens.</h3>
+          <p>Ett tryck den dag mensen börjar. Rytm räknar ut dina faser och anpassar veckans pass efter dem.</p>
+          <div class="step-phone">{{PHONE_CYKEL}}</div>
+        </li>
+        <li class="story-step" data-screen="Träning">
+          <span class="label">I gymmet</span><h3>Följ passet, en övning i taget.</h3>
+          <p>Passet visar en övning åt gången, med vad du körde sist och ett förslag på nästa vikt. Du loggar ett set med ett tryck.</p>
+          <div class="step-phone">{{PHONE_TRAIN}}</div>
+        </li>
+        <li class="story-step" data-screen="Kost">
+          <span class="label">Vid bordet</span><h3>Ät mot ett mål som är ditt.</h3>
+          <p>Sök bland livsmedel, välj något du åt nyligen eller logga direkt ur veckomenyn. Dagboken visar vad du har kvar och tre recept som ryms.</p>
+          <div class="step-phone">{{PHONE_KOST}}</div>
+        </li>
+        <li class="story-step" data-screen="Statistik">
+          <span class="label">Efter några veckor</span><h3>Se att det går framåt.</h3>
+          <p>Personbästa per övning, volym vecka för vecka och en sammanfattning varje söndag. Utvecklingen blir en del av motivationen.</p>
+          <div class="step-phone">{{PHONE_STAT}}</div>
+          <a class="btn" href="{{APP}}">Prova själv <i aria-hidden="true">→</i></a>
+        </li>
+      </ol>
+    </div>
+    <div class="stats rv">
+      <div><b>269</b><span>Övningar med guide</span></div>
+      <div><b>355</b><span>Recept med makron</span></div>
+      <div><b>11</b><span>Färdiga program</span></div>
+      <div><b>5</b><span>Mål att välja mellan</span></div>
+    </div>
+  </div>
+  <div class="sec-head rv wrap" style="margin-top:clamp(56px,7vw,96px)">
+    <p class="label">Mer i appen</p>
+    <h2>Byggd för <em>vardagen.</em></h2>
+    <p class="lede">Veckomeny, klocka, hämtmat och en sammanfattning av veckan. Svep i sidled.</p>
+  </div>
+  {{GALLERY}}
+  <div class="wrap">
+    <p class="sec-foot rv"><a class="more" href="appen.html">Se allt appen gör <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section id="mal" class="pt0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="label">Ditt mål</p>
+      <h2>Välj vart du ska. <em>Rytm räknar resten.</em></h2>
+    </div>
+    <ul class="goals rv">
+      <li><b>Bygga muskler</b><span>Forma och bygg styrka</span><small>Progressiv överbelastning, tyngre last</small></li>
+      <li><b>Gå ner i vikt</b><span>Bevara muskel, tappa fett</span><small>Helkropp och rörelse, något högre reps</small></li>
+      <li><b>Gå upp i vikt</b><span>Bygg massa stadigt</span><small>Styrka och tillräckligt med mat</small></li>
+      <li><b>Rörlighet &amp; styrka</b><span>Rörlig, stark, smärtfri</span><small>Rörlighet, kontroll, lättare last</small></li>
+      <li><b>Behålla &amp; må bra</b><span>Konsekvens och balans</span><small>Blandad träning, hållbar rytm</small></li>
+    </ul>
+    <p class="sec-foot rv"><a class="more" href="mal.html">Så räknas kalorier och protein för varje mål <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="pt0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="label">Kom igång</p>
+      <h2>Tre steg, <em>sedan tränar du.</em></h2>
+    </div>
+    <ol class="how rv">
+      <li><span class="n">01</span><h3>Skapa konto</h3><p>Det är gratis och görs i webbläsaren på app.rytmstudio.se. Inget att ladda ner.</p></li>
+      <li><span class="n">02</span><h3>Svara på några frågor</h3><p>Vikt, längd, ålder, hur aktiv du är och vilket mål du har. Av det räknar Rytm ut dina kalorier, makron och ditt vattenmål.</p></li>
+      <li><span class="n">03</span><h3>Logga din mens</h3><p>När appen vet var du är i cykeln anpassas veckans pass efter dina faser.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="pt0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="label">Vanliga frågor</p>
+      <h2>Det folk <em>brukar undra.</em></h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Vad kostar Rytm?</summary><div class="a"><p>Ingenting i dag. Det är gratis att skapa konto och använda appen, och du behöver inte ange kortuppgifter.</p></div></details>
+      <details><summary>Måste jag ladda ner något?</summary><div class="a"><p>Nej. Rytm körs i webbläsaren på app.rytmstudio.se. Vill du ha den som en app lägger du den på hemskärmen.</p></div></details>
+      <details><summary>Måste jag logga min cykel?</summary><div class="a"><p>Nej. Du kan logga träning och kost ändå. Men det är först när du loggar din mens som veckoplanen anpassas efter dina faser.</p></div></details>
+      <details><summary>Är Rytm medicinsk rådgivning?</summary><div class="a"><p>Nej. Rytm är ett träningsverktyg med allmänna förslag. Det ersätter inte vård, och det är inget preventivmedel.</p></div></details>
+    </div>
+    <p class="sec-foot rv"><a class="more" href="fragor.html">Alla frågor och svar <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+{{CTA_HOME}}

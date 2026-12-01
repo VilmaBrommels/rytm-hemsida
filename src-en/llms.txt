@@ -1,0 +1,34 @@
+# Rytm
+
+> Rytm is a Swedish training app that adapts the week's workouts to the four phases of the menstrual cycle and calculates calories, macros and water for the user's goal. The app runs in the browser at https://app.rytmstudio.se and is free to get started with.
+
+## Facts
+
+- Four phases in a 28-day cycle: menstruation (days 1–5, suggested intensity 40 %), follicular phase (days 6–12, 100 %), ovulation (days 13–15, 95 %), luteal phase (days 16–28, 65 %).
+- Ovulation is assumed to fall 14 days before the next period. Logged bleeding takes precedence over the forecast. After two logged cycle starts, the user's own cycle length is used.
+- 269 exercises with a step-by-step guide, 11 ready-made programs, 355 recipes with calculated macros.
+- Weekly menu with shopping list, own recipes, own sessions and programs, suggestions for the next weight, a timer for static exercises, weekly summary.
+- Over 450 restaurant and takeaway dishes with approximate nutritional values.
+- Five goals: Build muscle (+220 kcal, 1.9 g protein/kg), Lose weight (−450 kcal, 2.0 g/kg), Gain weight (+420 kcal, 1.8 g/kg), Mobility & strength (±0 kcal, 1.6 g/kg), Maintain & feel good (±0 kcal, 1.7 g/kg).
+- Water target: 35 ml per kilo of body weight, in glasses of 250 ml, between 6 and 12 glasses.
+- Rytm is a training tool. It is not medical advice and not contraception. Age limit 16 years.
+
+## Pages
+
+- [Home](https://rytmstudio.se/): overview
+- [The cycle](https://rytmstudio.se/cykeln): how to train with the menstrual cycle and how the app works out the phases
+- [The app](https://rytmstudio.se/appen): all features
+- [Goals](https://rytmstudio.se/mal): how calories, protein and water are calculated
+- [Pricing](https://rytmstudio.se/pris): free today, no card details, no paid subscription
+- [Your data](https://rytmstudio.se/din-data): what is stored, providers, deletion within 30 days
+- [Common questions](https://rytmstudio.se/fragor)
+- [About us](https://rytmstudio.se/om): who is behind it and contact
+- [Privacy policy](https://rytmstudio.se/integritet)
+- [Terms and conditions](https://rytmstudio.se/villkor)
+
+## Knowledge base
+
+- [Knowledge base](https://rytmstudio.se/kunskap): all articles
+{{ARTICLES}}
+
+Contact: rytmstudio@hotmail.com

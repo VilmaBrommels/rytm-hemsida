@@ -1,0 +1,38 @@
+# Rytm
+
+> Rytm är en svensk träningsapp som anpassar veckans träningspass efter menscykelns fyra faser och räknar ut kalorier, makron och vatten efter användarens mål. Appen körs i webbläsaren på https://app.rytmstudio.se och är gratis att komma igång med.
+
+## Fakta
+
+- Fyra faser i en 28-dagarscykel: menstruation (dag 1–5, föreslagen intensitet 40 %), follikelfas (dag 6–12, 100 %), ägglossning (dag 13–15, 95 %), lutealfas (dag 16–28, 65 %).
+- Ägglossningen antas ligga 14 dagar före nästa mens. Loggad blödning går före prognosen. Efter två loggade cykelstarter används användarens egen cykellängd.
+- 269 övningar med steg-för-steg-guide, 11 färdiga program, 355 recept med uträknade makron.
+- Veckomeny med inköpslista, egna recept, egna pass och program, förslag på nästa vikt, klocka för statiska övningar, veckosammanfattning.
+- Över 450 restaurang- och hämtmatsrätter med ungefärliga näringsvärden.
+- Fem mål: Bygga muskler (+220 kcal, 1,9 g protein/kg), Gå ner i vikt (−450 kcal, 2,0 g/kg), Gå upp i vikt (+420 kcal, 1,8 g/kg), Rörlighet & styrka (±0 kcal, 1,6 g/kg), Behålla & må bra (±0 kcal, 1,7 g/kg).
+- Vattenmål: 35 ml per kilo kroppsvikt, i glas om 2,5 dl, mellan 6 och 12 glas.
+- Rytm är ett träningsverktyg. Det är inte medicinsk rådgivning och inget preventivmedel. Åldersgräns 16 år.
+
+## Sidor
+
+- [Startsida](https://rytmstudio.se/): översikt
+- [Cykeln](https://rytmstudio.se/cykeln): hur man tränar efter menscykeln och hur appen räknar ut faserna
+- [Appen](https://rytmstudio.se/appen): alla funktioner
+- [Mål](https://rytmstudio.se/mal): hur kalorier, protein och vatten räknas ut
+- [Pris](https://rytmstudio.se/pris): gratis i dag, inga kortuppgifter, inget betalt abonnemang
+- [Din data](https://rytmstudio.se/din-data): vad som sparas, leverantörer, radering inom 30 dagar
+- [Vanliga frågor](https://rytmstudio.se/fragor)
+- [Om oss](https://rytmstudio.se/om): vilka som står bakom och kontakt
+- [Integritetspolicy](https://rytmstudio.se/integritet)
+- [Allmänna villkor](https://rytmstudio.se/villkor)
+
+## Kunskapsbank
+
+- [Kunskapsbank](https://rytmstudio.se/kunskap): alla artiklar
+- [Träna under mens: går det, och hur hårt?](https://rytmstudio.se/trana-under-mens): Kan man träna när man har mens? Ja. Här är vad forskningen säger om prestation, mensvärk och järn, och hur du anpassar passet.
+- [Träna i follikelfasen: är du starkast då?](https://rytmstudio.se/trana-i-follikelfasen): Är man starkast i follikelfasen? En svensk studie tyder på det, men forskningen är inte enig. Så använder du fasen i din träning.
+- [Träna vid ägglossning: toppform och knän.](https://rytmstudio.se/trana-vid-agglossning): Hur ska man träna vid ägglossning? Vad forskningen säger om styrka och knäleder, och varför du bör värma upp ordentligt.
+- [Träna i lutealfasen: PMS, hunger och jämn träning.](https://rytmstudio.se/trana-i-lutealfasen): Hur tränar man i lutealfasen och före mens? Om PMS, varför du är hungrigare och hur du anpassar träningen.
+- [Vad säger forskningen om att träna efter menscykeln?](https://rytmstudio.se/forskning-traning-menscykeln): Fungerar det att träna efter menscykeln? En genomgång av forskningen, påstående för påstående, med källor.
+
+Kontakt: rytmstudio@hotmail.com
