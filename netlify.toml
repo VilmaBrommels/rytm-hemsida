@@ -33,3 +33,13 @@
   to = "/"
   status = 404
   force = true
+
+# Skydd mot att sajten bäddas in på andra sidor, och mot att webbläsaren gissar filtyper
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=(), payment=(), usb=()"
