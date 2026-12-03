@@ -297,7 +297,7 @@ def strip(html):
 def jsonld(name, url, title, desc, page_html):
     """Structured data so search engines and AI assistants can read the page as facts."""
     import json
-    org = {"@type": "Organization", "@id": BASE + "/#org", "name": "Rytm", "url": BASE + "/", "email": "rytmstudio@hotmail.com"}
+    org = {"@type": "Organization", "@id": BASE + "/#org", "name": "Rytm", "url": BASE + "/", "email": "contact@rytmstudio.se"}
     graph = [org, {"@type": "WebPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "sv-SE", "isPartOf": {"@id": BASE + "/#site"}}]
     if name == "index":
         graph += [
@@ -398,7 +398,7 @@ def build_article(idx):
             '<a href="%s.html"><span class="label">Nästa →</span><b>%s</b></a></div></section>{{CTA}}'
             ) % ("".join('<a href="#%s">%s</a>' % t for t in toc), APP, col, text, REVIEW,
                  prev_[0], strip(prev_[3]), next_[0], strip(next_[3]))
-    org = {"@type": "Organization", "@id": BASE + "/#org", "name": "Rytm", "url": BASE + "/", "email": "rytmstudio@hotmail.com"}
+    org = {"@type": "Organization", "@id": BASE + "/#org", "name": "Rytm", "url": BASE + "/", "email": "contact@rytmstudio.se"}
     graph = [org,
              {"@type": "Article", "@id": url + "#article", "headline": strip(h1), "description": desc, "inLanguage": "sv-SE",
               "datePublished": UPDATED[0], "dateModified": UPDATED[0], "author": {"@id": BASE + "/#org"}, "publisher": {"@id": BASE + "/#org"},

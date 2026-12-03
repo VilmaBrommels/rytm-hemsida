@@ -31,4 +31,4 @@
 - [Knowledge base](https://rytmstudio.se/kunskap): all articles
 {{ARTICLES}}
 
-Contact: rytmstudio@hotmail.com
+Contact: contact@rytmstudio.se
